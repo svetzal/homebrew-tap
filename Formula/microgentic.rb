@@ -10,13 +10,13 @@ class Microgentic < Formula
     depends_on macos: :sequoia
 
     on_arm do
-      url "https://github.com/svetzal/microgentic/releases/download/v0.9.0/microgentic-darwin-arm64.tar.gz"
-      sha256 "9b5afe3517736790df2a869e8ae1edc503d3303464db404afa3199ccf9d57790"
+      url "https://github.com/svetzal/microgentic/releases/download/v0.11.0/microgentic-darwin-arm64.tar.gz"
+      sha256 "53da80d4a1519d08b2f368276450f35ddeb656de771a14737db56ead27dcdf6f"
     end
 
     on_intel do
-      url "https://github.com/svetzal/microgentic/releases/download/v0.9.0/microgentic-darwin-x64.tar.gz"
-      sha256 "960b98c9b038e4975d266bacf3d6bf48022457c56976d220d1d635984050e070"
+      url "https://github.com/svetzal/microgentic/releases/download/v0.11.0/microgentic-darwin-x64.tar.gz"
+      sha256 "e339736d84b1a1ae46bbfa398d1a9ae20d30d4be853ba3b69a57078bc197a2aa"
     end
   end
 
@@ -24,8 +24,8 @@ class Microgentic < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/svetzal/microgentic/releases/download/v0.9.0/microgentic-linux-x64.tar.gz"
-      sha256 "3316da8c73e8c5592a9b9f4902ef84c481a9c5c9fb950224835af1c9c04f4000"
+      url "https://github.com/svetzal/microgentic/releases/download/v0.11.0/microgentic-linux-x64.tar.gz"
+      sha256 "f5445276387b7605d094478a81db0607054e3faf6e889700bf7aece5d2257723"
     end
   end
 
