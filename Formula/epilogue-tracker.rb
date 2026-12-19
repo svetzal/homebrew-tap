@@ -4,13 +4,13 @@
 class EpilogueTracker < Formula
   desc "User-centric work management CLI using the Screenplay Pattern"
   homepage "https://epiloguetracker.ca/"
-  version "1.11.0"
+  version "1.12.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://s3.ca-central-1.amazonaws.com/epiloguetracker.ca-cli/v#{version}/et-darwin-arm64.tar.gz"
-      sha256 "150857e72bccb30aa7a9afe6ef50dfb31f08498454d7a904391060bec0d7c2e9"
+      sha256 "0061d1a9830754bdcf12f9e096d0381a6066828e9723c9d3c736b89a0139e8c2"
 
       def install
         bin.install "et-darwin-arm64" => "et"
@@ -19,7 +19,7 @@ class EpilogueTracker < Formula
 
     on_intel do
       url "https://s3.ca-central-1.amazonaws.com/epiloguetracker.ca-cli/v#{version}/et-darwin-x64.tar.gz"
-      sha256 "b682bf3fecfe78d970a1bd2bbfe40aa321fff86848271d5d45194e1c0ed68f94"
+      sha256 "8595bd1706ad1f2f20983a7b5a4bdc7b08a7669364ce92c76746e5ee47b47bd3"
 
       def install
         bin.install "et-darwin-x64" => "et"
@@ -30,7 +30,7 @@ class EpilogueTracker < Formula
   on_linux do
     on_intel do
       url "https://s3.ca-central-1.amazonaws.com/epiloguetracker.ca-cli/v#{version}/et-linux-x64.tar.gz"
-      sha256 "05931307f9bcb3f0be6d6c612a2260686ff811742b1112d13f6d30ec00d9a99c"
+      sha256 "04bbb0fd0663553dd7122883ef276cfd791b132462f10aff7ef30fd67c87a4a3"
 
       def install
         bin.install "et-linux-x64" => "et"
