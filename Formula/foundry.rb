@@ -4,13 +4,13 @@
 class Foundry < Formula
   desc "Event-driven workflow engine for engineering automation"
   homepage "https://github.com/svetzal/foundry"
-  version "0.64.2"
+  version "0.65.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/svetzal/foundry/releases/download/v0.64.2/foundry-darwin-arm64.tar.gz"
-      sha256 "948efd5a6ff2ec8a8e338b92ada0736c99eb351ae3fe45e0eeaac053084c0d57"
+      url "https://github.com/svetzal/foundry/releases/download/v0.65.0/foundry-darwin-arm64.tar.gz"
+      sha256 "9d316daea4a72821ae83ae3fec2635a33f68ff6cbd151afdf829a05878c8d87f"
 
       def install
         bin.install "foundry"
@@ -19,8 +19,8 @@ class Foundry < Formula
     end
 
     on_intel do
-      url "https://github.com/svetzal/foundry/releases/download/v0.64.2/foundry-darwin-x64.tar.gz"
-      sha256 "8b609893b9dd08b1bae722fe01b9b4108873d03c83ea7563967fd80990961e6f"
+      url "https://github.com/svetzal/foundry/releases/download/v0.65.0/foundry-darwin-x64.tar.gz"
+      sha256 "d9fd414016c00d24ba53ac57cd1a9f0dc967082fe2f5e0a043445823ec60f0b4"
 
       def install
         bin.install "foundry"
@@ -31,8 +31,8 @@ class Foundry < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/svetzal/foundry/releases/download/v0.64.2/foundry-linux-x64.tar.gz"
-      sha256 "c495ca58f123423a54ab2520eea4a4560d65aac833f4ddc92f6a025e1762dcf2"
+      url "https://github.com/svetzal/foundry/releases/download/v0.65.0/foundry-linux-x64.tar.gz"
+      sha256 "36fc9539333dd5ffd142478eb18e5dddde838ecb9608189713b17cb90b8a503e"
 
       def install
         bin.install "foundry"
