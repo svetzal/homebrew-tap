@@ -4,13 +4,13 @@
 class Parite < Formula
   desc "NNTP/Usenet client and NZB search tool with media library management"
   homepage "https://github.com/svetzal/parite-cli"
-  version "0.23.4"
+  version "0.24.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://s3.ca-central-1.amazonaws.com/parite-releases/v0.23.4/parite-darwin-arm64.tar.gz"
-      sha256 "8e03388f99254f60f4bb3d8373cacebad36aa69fe5c65d8ef3ea7fb3abd194b9"
+      url "https://s3.ca-central-1.amazonaws.com/parite-releases/v0.24.0/parite-darwin-arm64.tar.gz"
+      sha256 "283c66b82cd85949b6468d1ea14d36c03b32f6a574a750441cfbbdf28b9ba1d6"
 
       def install
         bin.install "parite"
@@ -20,8 +20,8 @@ class Parite < Formula
     end
 
     on_intel do
-      url "https://s3.ca-central-1.amazonaws.com/parite-releases/v0.23.4/parite-darwin-x64.tar.gz"
-      sha256 "e79142aae166fbcffaeffd12bb97711cad81733bffce7dbedcaae6a1ab60a689"
+      url "https://s3.ca-central-1.amazonaws.com/parite-releases/v0.24.0/parite-darwin-x64.tar.gz"
+      sha256 "68e7c32c3a5b917288875db5d78a29765b83abbc27474fd58b4887c3d742a1f5"
 
       def install
         bin.install "parite"
@@ -33,8 +33,8 @@ class Parite < Formula
 
   on_linux do
     on_intel do
-      url "https://s3.ca-central-1.amazonaws.com/parite-releases/v0.23.4/parite-linux-x64.tar.gz"
-      sha256 "685461aca134a7f0a1d7810083193e4a63c1d132a2b1c933ccfbadaf097be7bd"
+      url "https://s3.ca-central-1.amazonaws.com/parite-releases/v0.24.0/parite-linux-x64.tar.gz"
+      sha256 "1d04dc25f8ee86b95a132272ed9f2db7168217bd1295d55ff9b8da6a7fd7dd1a"
 
       def install
         bin.install "parite"
