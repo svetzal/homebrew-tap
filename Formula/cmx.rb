@@ -4,13 +4,13 @@
 class Cmx < Formula
   desc "Package manager for agents and skills across AI coding assistants"
   homepage "https://github.com/svetzal/context-mixer2"
-  version "4.2.0"
+  version "4.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/svetzal/context-mixer2/releases/download/v4.2.0/cmx-darwin-arm64.tar.gz"
-      sha256 "a1522769ad367ef1c9511665758a16b3c4d7c17dd80d1e9ffea76d7adf6b9696"
+      url "https://github.com/svetzal/context-mixer2/releases/download/v4.2.1/cmx-darwin-arm64.tar.gz"
+      sha256 "877ef4f1d7a812d4ba14f44f6fe147e230347e9f4f70ccf115642003afd8f61f"
 
       def install
         bin.install "cmx"
@@ -18,8 +18,8 @@ class Cmx < Formula
     end
 
     on_intel do
-      url "https://github.com/svetzal/context-mixer2/releases/download/v4.2.0/cmx-darwin-x64.tar.gz"
-      sha256 "2518841f4c4190ba0208dce08060e7bb6d3f864f7cee8d13df25e535ff3b1dde"
+      url "https://github.com/svetzal/context-mixer2/releases/download/v4.2.1/cmx-darwin-x64.tar.gz"
+      sha256 "51bcc84872f6bb68414d4e505b9d4abda392b21ceccef46a2bab1a9a1a38f160"
 
       def install
         bin.install "cmx"
@@ -29,8 +29,8 @@ class Cmx < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/svetzal/context-mixer2/releases/download/v4.2.0/cmx-linux-x64.tar.gz"
-      sha256 "aac6a192638b1a192b56063139400ce5c6a94f8b36cc3640b37838b986531b14"
+      url "https://github.com/svetzal/context-mixer2/releases/download/v4.2.1/cmx-linux-x64.tar.gz"
+      sha256 "ceb96a8b0d848925174915101564b87f1bd3c0c4123e70975701c0afc04951b4"
 
       def install
         bin.install "cmx"
